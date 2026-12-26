@@ -1,8 +1,16 @@
 # Default Distance
 
-[![Checks](https://github.com/amoshu121/default-distance/actions/workflows/checks.yml/badge.svg)](https://github.com/amoshu121/default-distance/actions/workflows/checks.yml)
+Recover the implied value of assets from equity and measure the distance to a liability threshold in units of asset volatility.
 
-A small numerical study of a one-year structural credit model. Starting from equity value, the solver recovers implied assets by bisection and reports the log distance from a liability threshold in units of asset volatility.
+**[▶ Explore the sensitivity grid](https://amoshu121.github.io/default-distance/)**　 · 　[Quick start](#run-a-sensitivity-grid)　 · 　[Solver](dtd_service/model.py)　 · 　[Checks](https://github.com/amoshu121/default-distance/actions/workflows/checks.yml)
+
+[![Five by five matrix of distance to default by volatility and equity at a three percent rate](docs/preview.png)](https://amoshu121.github.io/default-distance/)
+
+*The browser displays 150 solutions from the Python bisection solver across six interest rates. All inputs are fictional.*
+
+### Read one row
+
+At a 3% rate and equity of 45, raising volatility from 15% to 35% lowers the distance from **2.570** to **1.050**. Switch the interest rate to see how the implied asset value changes the result.
 
 ## Run a sensitivity grid
 
